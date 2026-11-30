@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Senior+Full+Stack+Developer+%F0%9F%9A%80;MERN+%26+MEAN+Stack+Engineer+%F0%9F%94%A5;React.js+%7C+Node.js+%7C+MongoDB+Expert+%F0%9F%92%BB;4%2B+Years+of+Production+Engineering+%E2%9A%A1)](https://git.io/typing-svg)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=durairaja&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/durairaja)
-[![Portfolio](https://img.shields.io/badge/Portfolio-durairaja.com-70A5FD?style=flat-square&logo=firefox&logoColor=white)](durai-profile.lovable.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-durairaja.com-70A5FD?style=flat-square&logo=firefox&logoColor=white)](https://durai-profile.lovable.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/durairaja)
 [![Email](https://img.shields.io/badge/Email-duraitech5448@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:duraitech5448@gmail.com)
 
