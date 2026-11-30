@@ -43,7 +43,7 @@
 
 **📍 Location** &nbsp; ![Chennai](https://img.shields.io/badge/Chennai-India-FF6B35?style=flat-square&logo=googlemaps&logoColor=white)
 
-**🌐 Portfolio** &nbsp; [![durairaja.com](https://img.shields.io/badge/durairaja.com-visit-70A5FD?style=flat-square&logo=firefox&logoColor=white)](https://durairaja.com)
+**🌐 Portfolio** &nbsp; [![https://durai-profile.lovable.app](https://img.shields.io/badge/durai-profile.lovable.app-visit-70A5FD?style=flat-square&logo=firefox&logoColor=white)](https://durai-profile.lovable.app)
 
 **📧 Email** &nbsp; [![Email](https://img.shields.io/badge/duraitech5448@gmail.com-write-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:duraitech5448@gmail.com)
 
